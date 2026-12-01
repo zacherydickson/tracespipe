@@ -138,3 +138,5 @@ Version 1.14.6
 	Default minimum similarity is now used only if no minimal similarity option (raw/length/virus) is specified
 Version 1.14.7
 	Disabled Cut-front in read proprocessing to improve mapping based deduplication
+Version 1.14.8
+	The command used to call tracespipe is now written to stdout

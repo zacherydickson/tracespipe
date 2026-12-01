@@ -481,6 +481,8 @@ if [ "$#" -eq 0 ];
   SHOW_HELP=1;
   fi
 #
+echo -e "\e[34m[TRACESPipe]\e[32m COMMAND: $0\e[0m";
+#
 POSITIONAL=();
 #
 while [[ $# -gt 0 ]]
